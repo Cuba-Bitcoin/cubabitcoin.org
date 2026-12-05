@@ -539,7 +539,14 @@
 
                             <div class="stat-card">
                                 <div class="stat-icon"><i class="bi bi-calendar3"></i></div>
-                                <div class="stat-number" data-target="3">0</div>
+                                <div class="stat-number" id="years-active" data-target="4">0</div>
+                                <script>/* Full years since Cuba Bitcoin was founded on December 7, 2022 */
+                                    (function () {
+                                        var now = new Date();
+                                        var years = now.getFullYear() - 2022;
+                                        if (now < new Date(now.getFullYear(), 11, 7)) years--;
+                                        document.getElementById("years-active").dataset.target = years;
+                                    })();</script>
                                 <div class="stat-label">Years promoting Bitcoin usage in Cuba and worldwide</div>
                             </div>
 
@@ -553,6 +560,324 @@
                     <div class="collapse" id="timelineCollapse">
                         <div class="main-timeline">
                             
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - NOVEMBER 19</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin at the 2026 Circular Economy Summit at Bitcoin Beach</p>
+                                    <p class="text-muted">
+                                        <strong>Forte11</strong> presented at <strong>Bitcoin Beach</strong>, El Salvador, how Bitcoin can help Cuba and the tools built by the community.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2123543475690090617" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - NOVEMBER 11</h4>
+                                    <p class="text-uppercase">Third edition of Bitcoin Fácil announced</p>
+                                    <p class="text-muted">
+                                        The <strong>3rd edition of the Bitcoin Fácil course</strong> was announced, created and organized by <strong>Cuba Bitcoin</strong> for people with no prior knowledge.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2120613554873405446" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - OCTOBER 30 AND 31</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin at LaBitConf 2026</p>
+                                    <p class="text-muted">
+                                        The community was represented by <strong>Catry_a</strong> and <strong>Forte11</strong>.
+                                    </p>
+                                    <p class="text-muted">
+                                        <strong>Forte11</strong> spoke about <strong>Cashu</strong> and the <strong>Cashu4Community</strong> project. <strong>Catry_a</strong> and <strong>negrunch</strong> led the workshop on the attack on lnp2pbot and how <strong>Mostro</strong> was hardened.
+                                    </p>
+                                    <p class="text-muted">
+                                        <strong>Catry_a</strong> and <strong>Forte11</strong> also joined the panel <a href="https://www.youtube.com/watch?v=ucM03CySJYc" target="_blank" rel="noopener"><em>“Bitcoin: a lifeline in countries under sanctions and blockades”</em></a>, with elsultanbitcoin and Jhon Martínez, on how Bitcoin is used in Cuba and Venezuela when the financial system shuts its doors.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2116336653115498877" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - OCTOBER 26</h4>
+                                    <p class="text-uppercase">First release of Bosstro</p>
+                                    <p class="text-muted">
+                                        <strong>Forte11</strong>, a Cuba Bitcoin member, released the first version of <a href="https://github.com/MostroP2P/bosstro" target="_blank">Bosstro</a>, the mobile app for <strong>Mostro</strong> dispute solvers.
+                                    </p>
+                                    <p class="text-muted">
+                                        It lets solvers take disputes, chat with buyer and seller over encrypted messages, and settle them from a phone.
+                                    </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - OCTOBER 15</h4>
+                                    <p class="text-uppercase">Launch of tasaK and Nostr Inspect</p>
+                                    <p class="text-muted">
+                                        <a href="https://tasak.app" target="_blank">tasak.app</a>, built by <strong>Forte11</strong>, shows the <strong>K Rate</strong>: a <strong>transparent USD/CUP rate</strong>, calculated from P2P bitcoin trades actually completed on Mostro nodes and verifiable by anyone on Nostr. It is an alternative to other rates that cannot be verified and whose price can be manipulated for political reasons.
+                                    </p>
+                                    <p class="text-muted">
+                                        <a href="https://nostrinspect.com" target="_blank">nostrinspect.com</a>, built by <strong>Catry_a</strong>, lets anyone inspect, verify and monitor Nostr events on any relay.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2110869116856778851" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - AUGUST 30</h4>
+                                    <p class="text-uppercase">Bitcoin Yayabo is born in Sancti Spíritus</p>
+                                    <p class="text-muted">
+                                        <strong>Bitcoin Yayabo</strong> is born, a new Bitcoin education community in <strong>Sancti Spíritus</strong> province.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2094295639861416133" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - AUGUST 10</h4>
+                                    <p class="text-uppercase">lnp2pbot shuts down after an attack</p>
+                                    <p class="text-muted">
+                                        After an attack, <strong>lnp2pbot</strong> came to an end. It was the first tool that let Cubans trade bitcoin over Lightning safely and without handing over their data.
+                                    </p>
+                                    <p class="text-muted">
+                                        The <strong>CUBA_lnp2p</strong> community later gave rise to <strong>Cuba Bitcoin</strong>.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2086901541517050234" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - JUNE 26</h4>
+                                    <p class="text-uppercase">First meetup of the La Isla BTC and Cuba Bitcoin Education Track</p>
+                                    <p class="text-muted">
+                                        The Education Track meetup series kicked off on the <strong>Isle of Youth</strong>. The first session covered the history of money, its functions and why we need a better one than the banks'.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/laislabtc24/status/2070806789386391808" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - JUNE 14</h4>
+                                    <p class="text-uppercase">La Isla BTC and Cuba Bitcoin announce the Education Track</p>
+                                    <p class="text-muted">
+                                        <strong>La Isla BTC</strong>, supported by <strong>Cuba Bitcoin</strong>, announced a series of <strong>24 meetups in one year</strong> (2 per month) on the <strong>Isle of Youth</strong> to teach about Bitcoin.
+                                    </p>
+                                    <p class="text-muted">
+                                        The goal: get <strong>21 businesses</strong> accepting Bitcoin and <strong>more than 100 people</strong> using it regularly.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/laislabtc24/status/2066357474341298209" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - JUNE</h4>
+                                    <p class="text-uppercase">Bitalion's university lectures</p>
+                                    <p class="text-muted">
+                                        On <strong>June 14</strong> <strong>Bitalion</strong> gave a university class, and on <strong>June 24</strong> the keynote <em>“Bitcoin, a real tool in difficult times”</em>.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2069850337402347980" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - MAY 22</h4>
+                                    <p class="text-uppercase">Bitcoin Pizza Day in Cuba</p>
+                                    <p class="text-muted">
+                                        <strong>Pizza Day</strong> was celebrated in <strong>Sancti Spíritus</strong> and elsewhere on the island, paying with <strong>LaChispa</strong> (Lightning) and <strong>ElCaju</strong> (Cashu).
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2058006939502600252" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - MAY 3</h4>
+                                    <p class="text-uppercase">Kawi Remesas accepts Bitcoin over Lightning</p>
+                                    <p class="text-muted">
+                                        <strong>Kawi Remesas</strong> began accepting Bitcoin over Lightning using <strong>Cuba Bitcoin</strong>'s infrastructure.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2050947650065670608" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - APRIL 24</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin at FLISoL 2026</p>
+                                    <p class="text-muted">
+                                        <strong>Bitalion</strong> brought open-source Bitcoin hardware to the <strong>FLISoL</strong> festival in Sancti Spíritus: Jade, SeedSigner, Bitaxe, LightningPiggy, TPoS and NFC cards.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2047672679444910127" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - APRIL 19</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin's Lightning node passes 2.5 BTC processed</p>
+                                    <p class="text-muted">
+                                        The community's Lightning node passed <strong>2.5 BTC</strong> in outgoing transactions, a milestone covered by <a href="https://www.criptonoticias.com/comunidad/hito-cuba-procesamiento-bitcoin-nodo-lightning/" target="_blank">CriptoNoticias</a>.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2045844146523431267" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - APRIL 4</h4>
+                                    <p class="text-uppercase">Stable sats (USD) inside Cashu</p>
+                                    <p class="text-muted">
+                                        Thanks to a contribution by <strong>Forte11</strong> to <a href="https://github.com/cashubtc/nutshell/releases/tag/0.20.0" target="_blank">Nutshell 0.20.0</a>, the Cuba Bitcoin mint offers <strong>USD without leaving Bitcoin</strong>: in and out over Lightning, stable value, and sendable even offline.
+                                    </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - MARCH 5</h4>
+                                    <p class="text-uppercase">Launch of the “C++ from scratch” course</p>
+                                    <p class="text-muted">
+                                        A <strong>free</strong> programming course taught by <strong>Forte11</strong>, built on challenges and logic problems, to learn the language behind Bitcoin.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2029707789648503212" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - FEBRUARY 15</h4>
+                                    <p class="text-uppercase">Launch of Kmbalache and ElCaju</p>
+                                    <p class="text-muted">
+                                        <a href="../kmbalache/en/index.html">Kmbalache</a>, Cuba Bitcoin's <strong>Mostro</strong> instance, lets people buy and sell BTC P2P without KYC.
+                                    </p>
+                                    <p class="text-muted">
+                                        The same day, the first version of <a href="https://elcaju.me" target="_blank">ElCaju</a>, the community's Cashu wallet, was released.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2023193001887961429" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2026 - JANUARY 26</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin at the Circular Economy Summit at Bitcoin Beach</p>
+                                    <p class="text-muted">
+                                        Cuba Bitcoin took part in the Bitcoin circular economy gathering at <strong>Bitcoin Beach</strong>, El Salvador.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/2016010741959033111" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2025 - NOVEMBER 23</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin at Economía Bitcoin</p>
+                                    <p class="text-muted">
+                                        <strong>Bitalion</strong> joined the panel <em>“Sowing Bitcoin, growing leaders”</em>.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/1992620327747108999" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2025 - NOVEMBER 15</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin at Adopting Bitcoin</p>
+                                    <p class="text-muted">
+                                        <strong>Bitalion</strong> presented <em>“Bitcoin where it's needed most: the story of Cuba Bitcoin”</em>: the education programs and the infrastructure built by the community.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/1989658933842350097" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2025 - NOVEMBER 13</h4>
+                                    <p class="text-uppercase">Cuba Bitcoin at the My First Bitcoin unconference</p>
+                                    <p class="text-muted">
+                                        <strong>Bitalion</strong> told the story of Cuba Bitcoin at the <strong>My First Bitcoin</strong> unconference.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/1989138741752131795" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline right">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2025 - OCTOBER 30</h4>
+                                    <p class="text-uppercase">Donation drive for Hurricane Melissa</p>
+                                    <p class="text-muted">
+                                        Together with <strong>Proyecto Huellas</strong>, Cuba Bitcoin raised Bitcoin donations for families affected by Hurricane <strong>Melissa</strong> through its BTCPay Server.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/1985423592155119941" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="timeline left">
+                                <div class="card">
+                                    <div class="card-body p-4">
+                                    <h4>2025 - AUGUST 2</h4>
+                                    <p class="text-uppercase">Launch of LaChispa</p>
+                                    <p class="text-muted">
+                                        <a href="https://lachispa.me" target="_blank">LaChispa</a>, the community's Lightning wallet built by <strong>Cuba Bitcoin</strong> members, was launched.
+                                    </p>
+                                    <p class="text-muted"><a href="https://x.com/Cuba_BTC/status/1951704760341627061" target="_blank" rel="noopener">View post</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
                             <div class="timeline right">
                                 <div class="card">
                                     <div class="card-body p-4">
