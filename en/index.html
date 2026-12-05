@@ -540,8 +540,13 @@
                             <div class="stat-card">
                                 <div class="stat-icon"><i class="bi bi-calendar3"></i></div>
                                 <div class="stat-number" id="years-active" data-target="4">0</div>
-                                <script>/* Cuba Bitcoin was founded in 2022: count years from there */
-                                    document.getElementById("years-active").dataset.target = new Date().getFullYear() - 2022;</script>
+                                <script>/* Full years since Cuba Bitcoin was founded on December 7, 2022 */
+                                    (function () {
+                                        var now = new Date();
+                                        var years = now.getFullYear() - 2022;
+                                        if (now < new Date(now.getFullYear(), 11, 7)) years--;
+                                        document.getElementById("years-active").dataset.target = years;
+                                    })();</script>
                                 <div class="stat-label">Years promoting Bitcoin usage in Cuba and worldwide</div>
                             </div>
 
